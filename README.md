@@ -81,3 +81,9 @@ Our relational SQL queries identified that high percentage representation does n
 │   └── analysis_queries.sql
 ├── cleaned_employment_analysis.csv
 └── README.md
+## Conclusion & Recommendations
+Gender Disparity Persists: Despite global sector expansion to nearly 48M workers by 2021, women remain underrepresented worldwide with a 31.5% median share.
+Policy Focus: For high-volume markets like India and the US, programs should prioritize female retention and senior technical leadership. For low-parity markets (<10%), foundational investments in early STEM education and labor market access are critical.
+Author
+Shanmitha
+@Shanmitha/24

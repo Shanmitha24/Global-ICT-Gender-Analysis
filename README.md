@@ -4,11 +4,11 @@ An end-to-end data analytics and relational database project examining gender re
 
 ---
 
-## 📊 Executive Overview Dashboard
+##  Executive Overview Dashboard
 
 ![Executive Dashboard](charts/executive_dashboard.png)
 
-### 📌 Key Performance Indicators (2021 Baseline)
+###  Key Performance Indicators (2021 Baseline)
 * **47.9 Million:** Global ICT employment total in 2021.
 * **+19.6%:** 5-year global industry workforce growth (2016 to 2021).
 * **31.5%:** Global median female employment share across 180 sovereign nations.
@@ -16,7 +16,7 @@ An end-to-end data analytics and relational database project examining gender re
 
 ---
 
-## 🔍 In-Depth Analytical Insights
+##  In-Depth Analytical Insights
 
 ### 1. Extreme Representation: Highest vs. Lowest Female Share (2021)
 To benchmark structural inclusion, countries were evaluated against a 25% minimum threshold for female technical employment.
@@ -57,7 +57,7 @@ Our relational SQL queries identified that high percentage representation does n
 
 ---
 
-## 🛠️ Tech Stack & Methodology
+##  Tech Stack & Methodology
 
 * **Languages & Libraries:** Python 3.10+, Pandas, Matplotlib, Seaborn
 * **Database & Querying:** MySQL 8.0, Relational Views, CTEs, Aggregations
@@ -81,9 +81,18 @@ Our relational SQL queries identified that high percentage representation does n
 │   └── analysis_queries.sql
 ├── cleaned_employment_analysis.csv
 └── README.md
-## Conclusion & Recommendations
-Gender Disparity Persists: Despite global sector expansion to nearly 48M workers by 2021, women remain underrepresented worldwide with a 31.5% median share.
-Policy Focus: For high-volume markets like India and the US, programs should prioritize female retention and senior technical leadership. For low-parity markets (<10%), foundational investments in early STEM education and labor market access are critical.
-Author
-Shanmitha
-@Shanmitha/24
+
+```
+
+---
+
+## 🎯 Conclusion & Recommendations
+
+* **Gender Disparity Persists:** Despite global sector expansion to nearly 48M workers by 2021, women remain underrepresented worldwide with a **31.5% median share**.
+* **Policy Focus:** For high-volume markets like India and the US, programs should prioritize female retention and senior technical leadership. For low-parity markets (< 10%), foundational investments in early STEM education and labor market access are critical.
+
+---
+
+## 👤 Author
+
+* **Shanmitha** — [@Shanmitha24](https://github.com/Shanmitha24)
